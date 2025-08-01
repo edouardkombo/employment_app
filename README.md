@@ -1,4 +1,4 @@
-# 📄 Employment Application Form (Tradeview Ltd.)
+# 📄 Employment Application Form
 
 This is a dynamic, multi-step employment application form for **any company.** It collects personal information, education history, employment background, language skills, and a final declaration. The form is designed with validation, section-based feedback, and dynamic field expansion.
 
